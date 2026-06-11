@@ -61,6 +61,7 @@ export default function WeekPanel({ week, onOpen, active = false }) {
       transition={{ type: "spring", stiffness: 190, damping: 25 }}
     >
       <div className="week-card-spotlight" aria-hidden="true" />
+      {active ? <div className="week-card-current"><Sparkles size={13} /> Current Chapter</div> : null}
       <div className="panel-number" aria-hidden="true">{week.weekNumber}</div>
       <div className="week-card-glass">
         <div className="week-card-topline">

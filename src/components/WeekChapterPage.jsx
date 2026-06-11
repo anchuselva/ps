@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowLeft, BookOpen, CheckCircle2, FileText, Lightbulb, Sparkles } from "lucide-react";
+import { ArrowLeft, BookOpen, CheckCircle2, FileText, Lightbulb, Sparkles, XCircle } from "lucide-react";
 import LecturePhotoCarousel from "./LecturePhotoCarousel.jsx";
 
 export default function WeekChapterPage({ week, onBack }) {
@@ -58,6 +58,22 @@ export default function WeekChapterPage({ week, onBack }) {
               {week.keyConcepts.map(([title, description], index) => (
                 <article key={title}><b>{String(index + 1).padStart(2, "0")}</b><div><h3>{title}</h3><p>{description}</p></div></article>
               ))}
+            </div>
+          </section>
+        ) : null}
+
+        {week.dos?.length || week.donts?.length ? (
+          <section className="grow-section dining-guidance-section">
+            <header><p>Practical Guide</p><h2>Dining Do's and Don'ts</h2></header>
+            <div className="dining-guidance-grid">
+              <article className="dining-dos">
+                <h3><CheckCircle2 size={22} /> Do</h3>
+                {week.dos?.map((item) => <p key={item}><CheckCircle2 size={17} /> {item}</p>)}
+              </article>
+              <article className="dining-donts">
+                <h3><XCircle size={22} /> Don't</h3>
+                {week.donts?.map((item) => <p key={item}><XCircle size={17} /> {item}</p>)}
+              </article>
             </div>
           </section>
         ) : null}

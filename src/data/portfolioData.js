@@ -1,4 +1,4 @@
-// Edit your personal details here before submitting or printing the report.
+﻿// Edit your personal details here before submitting or printing the report.
 export const studentProfile = {
   name: "Anchuga Selvaratnam",
   studentId: "SA24610389",
@@ -20,7 +20,6 @@ export const navLinks = [
   { label: "About", page: "about" },
   { label: "Module", page: "module" },
   { label: "Journey", page: "journey" },
-  { label: "Evidence", page: "evidence" },
   { label: "Skills", page: "skills" },
   { label: "Report", page: "report" },
   { label: "Contact", page: "contact" }
@@ -127,135 +126,135 @@ export const weekTwo = {
   intro:
     "This week focused on Emotional Intelligence and its importance in personal development, relationships, work performance, and leadership. I learned that emotional intelligence is the ability to understand, manage, and use emotions effectively. The session helped me understand how emotions affect behaviour, decision-making, communication, teamwork, and professional relationships.",
   learningOutcomes: [
-    "🧠 Understand the meaning of Emotional Intelligence",
-    "💬 Understand how emotions affect relationships and communication",
-    "👥 Identify how Emotional Intelligence supports leadership and teamwork",
-    "🌱 Apply practical Emotional Intelligence skills for personal development"
+    "ðŸ§  Understand the meaning of Emotional Intelligence",
+    "ðŸ’¬ Understand how emotions affect relationships and communication",
+    "ðŸ‘¥ Identify how Emotional Intelligence supports leadership and teamwork",
+    "ðŸŒ± Apply practical Emotional Intelligence skills for personal development"
   ],
   emotions: [
-    ["😊", "Joy"],
-    ["😟", "Fear"],
-    ["😠", "Anger"],
-    ["😢", "Sadness"],
-    ["❤️", "Love"],
-    ["😲", "Surprise"],
-    ["😳", "Shame"],
-    ["🤢", "Disgust"]
+    ["ðŸ˜Š", "Joy"],
+    ["ðŸ˜Ÿ", "Fear"],
+    ["ðŸ˜ ", "Anger"],
+    ["ðŸ˜¢", "Sadness"],
+    ["â¤ï¸", "Love"],
+    ["ðŸ˜²", "Surprise"],
+    ["ðŸ˜³", "Shame"],
+    ["ðŸ¤¢", "Disgust"]
   ],
   emojiGallery: [
-    "😀",
-    "😄",
-    "😊",
-    "😛",
-    "😂",
-    "😳",
-    "😬",
-    "😐",
-    "😎",
-    "😇",
-    "😅",
-    "😘",
-    "🙃",
-    "😉",
-    "😜",
-    "🤓",
-    "😗",
-    "😔",
-    "😕",
-    "😢",
-    "🙄",
-    "😑",
-    "☹️",
-    "😡"
+    "ðŸ˜€",
+    "ðŸ˜„",
+    "ðŸ˜Š",
+    "ðŸ˜›",
+    "ðŸ˜‚",
+    "ðŸ˜³",
+    "ðŸ˜¬",
+    "ðŸ˜",
+    "ðŸ˜Ž",
+    "ðŸ˜‡",
+    "ðŸ˜…",
+    "ðŸ˜˜",
+    "ðŸ™ƒ",
+    "ðŸ˜‰",
+    "ðŸ˜œ",
+    "ðŸ¤“",
+    "ðŸ˜—",
+    "ðŸ˜”",
+    "ðŸ˜•",
+    "ðŸ˜¢",
+    "ðŸ™„",
+    "ðŸ˜‘",
+    "â˜¹ï¸",
+    "ðŸ˜¡"
   ],
   learned: [
-    "😊 Emotions are not only feelings. They also include thoughts, psychological states, biological responses, and behaviours.",
-    "👀 Emotions can be shown through voice, breathing, sweating, facial expressions, muscle movement, and energy level.",
-    "🧠 Emotional Intelligence is the ability to understand and manage emotions in oneself and others.",
-    "⚖️ IQ supports cognitive ability, while EQ supports emotional control, relationships, stress management, and leadership.",
-    "🤝 Emotional Intelligence helps people build stronger relationships and manage conflicts.",
-    "🌱 Self-awareness means understanding what I feel and how my emotions affect my behaviour.",
-    "🧘 Self-regulation means expressing emotions at the right time, in the right place, and in the right way.",
-    "🎯 Motivation helps a person continue working towards goals even when facing challenges.",
-    "💗 Empathy means understanding what others are feeling and seeing situations from their perspective.",
-    "🌐 Social skills help people communicate, cooperate, manage conflict, and build strong relationships."
+    "ðŸ˜Š Emotions are not only feelings. They also include thoughts, psychological states, biological responses, and behaviours.",
+    "ðŸ‘€ Emotions can be shown through voice, breathing, sweating, facial expressions, muscle movement, and energy level.",
+    "ðŸ§  Emotional Intelligence is the ability to understand and manage emotions in oneself and others.",
+    "âš–ï¸ IQ supports cognitive ability, while EQ supports emotional control, relationships, stress management, and leadership.",
+    "ðŸ¤ Emotional Intelligence helps people build stronger relationships and manage conflicts.",
+    "ðŸŒ± Self-awareness means understanding what I feel and how my emotions affect my behaviour.",
+    "ðŸ§˜ Self-regulation means expressing emotions at the right time, in the right place, and in the right way.",
+    "ðŸŽ¯ Motivation helps a person continue working towards goals even when facing challenges.",
+    "ðŸ’— Empathy means understanding what others are feeling and seeing situations from their perspective.",
+    "ðŸŒ Social skills help people communicate, cooperate, manage conflict, and build strong relationships."
   ],
   concepts: [
     {
-      emoji: "😊",
+      emoji: "ðŸ˜Š",
       title: "Understanding Emotions",
       description:
         "I learned that emotions include feelings, thoughts, psychological states, biological responses, and behaviours. This helped me understand why emotions influence how people act and respond in different situations."
     },
     {
-      emoji: "👀",
+      emoji: "ðŸ‘€",
       title: "Emotional Leakage",
       description:
         "The session explained that emotions can be shown through voice, breathing, sweating, muscle movement, energy level, facial expressions, and body language. This helped me understand the importance of reading non-verbal cues in communication."
     },
     {
-      emoji: "🧠",
+      emoji: "ðŸ§ ",
       title: "IQ vs EQ",
       description:
         "I learned that IQ refers to cognitive abilities such as reasoning, learning, and problem-solving, while EQ refers to understanding, managing, and using emotions positively. Both are important, but EQ is very important for communication, teamwork, leadership, and stress management."
     },
     {
-      emoji: "🌱",
+      emoji: "ðŸŒ±",
       title: "Self-Awareness",
       description:
         "Self-awareness means knowing what I am feeling while I am feeling it. It helps me understand my strengths, limitations, behaviours, and emotional reactions."
     },
     {
-      emoji: "🧘",
+      emoji: "ðŸ§˜",
       title: "Self-Regulation",
       description:
         "Self-regulation is the ability to control and express emotions appropriately. Mindfulness, cognitive re-appraisal, acceptance, and problem-solving are useful strategies for emotional control."
     },
     {
-      emoji: "🎯",
+      emoji: "ðŸŽ¯",
       title: "Motivation",
       description:
         "Motivation means working towards goals with persistence, even during challenges. Emotionally intelligent people are often internally motivated and use optimism to continue moving forward."
     },
     {
-      emoji: "💗",
+      emoji: "ðŸ’—",
       title: "Empathy",
       description:
         "Empathy is the ability to sense what others are feeling and understand their perspective. It supports better communication, respect, and professional relationships."
     },
     {
-      emoji: "🌐",
+      emoji: "ðŸŒ",
       title: "Social Skills",
       description:
         "Social skills help people interact comfortably, communicate clearly, manage conflict, build relationships, cooperate, and work towards shared goals."
     },
     {
-      emoji: "👑",
+      emoji: "ðŸ‘‘",
       title: "Emotional Intelligence and Leadership",
       description:
         "I learned that leadership is not about domination. It is about persuading people to work towards a common goal. Emotional Intelligence helps leaders understand themselves, respond to others, and build trust."
     }
   ],
   pillars: [
-    ["🌱", "Self-Awareness", "Understanding emotions and behaviour.", 90],
-    ["🧘", "Self-Regulation", "Responding calmly and appropriately.", 85],
-    ["🎯", "Motivation", "Continuing towards goals with optimism.", 92],
-    ["💗", "Empathy", "Understanding others' feelings and perspectives.", 88],
-    ["🌐", "Social Skills", "Communicating and building relationships.", 90]
+    ["ðŸŒ±", "Self-Awareness", "Understanding emotions and behaviour.", 90],
+    ["ðŸ§˜", "Self-Regulation", "Responding calmly and appropriately.", 85],
+    ["ðŸŽ¯", "Motivation", "Continuing towards goals with optimism.", 92],
+    ["ðŸ’—", "Empathy", "Understanding others' feelings and perspectives.", 88],
+    ["ðŸŒ", "Social Skills", "Communicating and building relationships.", 90]
   ],
   skills: [
-    "🧠 Self-awareness",
-    "🧘 Self-regulation",
-    "💗 Empathy",
-    "🎯 Motivation",
-    "💬 Communication",
-    "🤝 Relationship management",
-    "⚖️ Conflict management",
-    "👑 Leadership",
-    "🌱 Positive thinking",
-    "🕊️ Stress management",
-    "👥 Teamwork",
-    "👂 Active listening"
+    "ðŸ§  Self-awareness",
+    "ðŸ§˜ Self-regulation",
+    "ðŸ’— Empathy",
+    "ðŸŽ¯ Motivation",
+    "ðŸ’¬ Communication",
+    "ðŸ¤ Relationship management",
+    "âš–ï¸ Conflict management",
+    "ðŸ‘‘ Leadership",
+    "ðŸŒ± Positive thinking",
+    "ðŸ•Šï¸ Stress management",
+    "ðŸ‘¥ Teamwork",
+    "ðŸ‘‚ Active listening"
   ],
   activities: [
     {
@@ -281,13 +280,13 @@ export const weekTwo = {
     { src: "/assets/week2/photo4.jpg", caption: "Learning empathy, motivation, and social skills" }
   ],
   evidence: [
-    "📘 Emotional Intelligence PowerPoint",
-    "📝 Class notes",
-    "🧠 EQ vs IQ learning notes",
-    "🌱 Self-awareness reflection",
-    "💗 Empathy and social skills notes",
-    "📸 Lecture photos",
-    "✍️ Personal reflection notes"
+    "ðŸ“˜ Emotional Intelligence PowerPoint",
+    "ðŸ“ Class notes",
+    "ðŸ§  EQ vs IQ learning notes",
+    "ðŸŒ± Self-awareness reflection",
+    "ðŸ’— Empathy and social skills notes",
+    "ðŸ“¸ Lecture photos",
+    "âœï¸ Personal reflection notes"
   ],
   reflection:
     "Week 2 helped me understand the importance of Emotional Intelligence in both personal and professional life. I learned that emotions affect the way people think, communicate, make decisions, and build relationships. Before this session, I mostly thought intelligence was about academic knowledge and problem-solving ability. However, this lesson helped me understand that emotional intelligence is equally important for workplace success.\n\nThe lesson on self-awareness encouraged me to think about my own emotions and how they influence my behaviour. I also learned that self-regulation is important because emotions must be expressed at the right time, in the right place, and in the right way. The topics of empathy and social skills helped me understand how to communicate better, respect others' feelings, and maintain good professional relationships.\n\nOverall, Week 2 improved my understanding of myself and others. It helped me realize that emotional control, empathy, motivation, and communication are important qualities for becoming a confident and professional individual.",
@@ -341,7 +340,7 @@ export const weekThree = {
     "Researching the company and job role helps identify important keywords and expectations.",
     "A CV should include personal information, professional summary, education, skills, work experience, achievements, and referees.",
     "A cover letter introduces the applicant and connects their skills and experience to the job role.",
-    "A cover letter should be individualized for each position and reflect knowledge of the employer’s needs.",
+    "A cover letter should be individualized for each position and reflect knowledge of the employerâ€™s needs.",
     "Common CV mistakes include spelling errors, grammar mistakes, irrelevant information, outdated details, overly long content, and inconsistent formatting."
   ],
   cvStructure: [
@@ -394,13 +393,13 @@ export const weekThree = {
   negativePoint:
     "At the beginning of this lesson, I found it challenging to decide what information should be included in a CV and what should be avoided. I also realized that tailoring a CV for a specific job requires careful reading of the job description and proper selection of relevant skills.",
   improvementPlan:
-    "To improve, I will regularly update my CV, check spelling and grammar carefully, tailor my CV for each job role, use clear formatting, and ask for feedback before submitting applications. I will also improve my cover letter writing by connecting my skills and experience more clearly to the employer’s requirements.",
+    "To improve, I will regularly update my CV, check spelling and grammar carefully, tailor my CV for each job role, use clear formatting, and ask for feedback before submitting applications. I will also improve my cover letter writing by connecting my skills and experience more clearly to the employerâ€™s requirements.",
   reflection:
     "Week 3 helped me understand the importance of presenting myself professionally through a CV and cover letter. Before this lesson, I thought a CV was mainly a list of qualifications and skills. However, I learned that a CV should be carefully structured, clearly formatted, and tailored to the job role. I also understood that a cover letter is not just a general letter, but an introduction that connects my background to the needs of the employer.\n\nThis session helped me reflect on my career ambitions and think about how I can present my education, projects, skills, and achievements in a professional way. The CV components activity and cover letter exercise helped me understand the correct structure and purpose of each section. Overall, this week improved my confidence in preparing job application documents and helped me become more ready for future internship and employment opportunities.",
   reportIntro:
     "During Week 3 of the Professional Skills module, I learned about crafting an effective CV and writing a professional cover letter. This lesson explained the purpose of a CV in the job application process and showed how a well-structured CV can create a positive first impression on potential employers.",
   reportSummary:
-    "A CV is a formal document that highlights a person’s academic background, qualifications, skills, work experience, achievements, and professional profile. The lesson emphasized that a CV should be clear, organized, concise, visually appealing, and error-free. I learned that a CV should also be tailored according to the job advertisement and employer requirements. Researching the company and job description helps identify important keywords and relevant skills that should be included.\n\nThe lesson also introduced the structure of a cover letter. A cover letter is an accompanying letter that introduces the applicant and connects their skills and experience to the job role. It should be customized for each application and should reflect an understanding of the employer’s needs.",
+    "A CV is a formal document that highlights a personâ€™s academic background, qualifications, skills, work experience, achievements, and professional profile. The lesson emphasized that a CV should be clear, organized, concise, visually appealing, and error-free. I learned that a CV should also be tailored according to the job advertisement and employer requirements. Researching the company and job description helps identify important keywords and relevant skills that should be included.\n\nThe lesson also introduced the structure of a cover letter. A cover letter is an accompanying letter that introduces the applicant and connects their skills and experience to the job role. It should be customized for each application and should reflect an understanding of the employerâ€™s needs.",
   reportReflection:
     "Week 3 helped me understand that a CV and cover letter are important professional documents that represent me before an interview. I learned that these documents must be clear, accurate, and tailored to the role I am applying for. This session helped me improve my ability to present my skills, education, projects, and achievements in a professional manner. It also encouraged me to update my CV regularly and prepare job application documents with more care and confidence."
 };
@@ -487,7 +486,7 @@ export const weekFour = {
   reflection:
     "The Portfolio Management session helped me understand the importance of maintaining a professional and reflective portfolio. Before this lesson, I mainly thought of a portfolio as a file containing certificates, documents, and screenshots. However, I learned that a portfolio should show my learning journey, skills, achievements, projects, reflections, strengths, weaknesses, and improvement plans.\n\nThis session also helped me understand the difference between personal portfolios, career portfolios, employment portfolios, and assessment portfolios. I realised that my Professional Skills portfolio is an assessment portfolio because it records my learning progress and evidence throughout the module. I also understood that my website can act as a digital portfolio where I can present my weekly learning, activities, lecture photos, reflections, and growth in a creative and professional way.\n\nOverall, this topic encouraged me to maintain my portfolio as a continuous record of my academic and professional development. It also helped me improve my confidence in presenting my learning journey during the final viva.",
   reportIntro:
-    "During this session, I learned about Portfolio Management and the importance of maintaining a professional portfolio. The lesson explained that a portfolio is a structured collection of documents, evidence, achievements, projects, and reflections that represent a person’s learning and professional growth.",
+    "During this session, I learned about Portfolio Management and the importance of maintaining a professional portfolio. The lesson explained that a portfolio is a structured collection of documents, evidence, achievements, projects, and reflections that represent a personâ€™s learning and professional growth.",
   reportSummary:
     "A portfolio can be used for many purposes such as job applications, career advancement, educational assessment, educational admissions, professional development, networking, personal branding, freelancing, skill demonstration, entrepreneurship, and career transition. It provides evidence of competence by showcasing skills, experiences, projects, achievements, certifications, and learning progress.\n\nThe lesson introduced different types of portfolios, including personal portfolios, career or dossier portfolios, employment portfolios, and assessment portfolios. A personal portfolio showcases creative work, talents, achievements, and interests. A career or dossier portfolio presents professional documents such as a CV, cover letter, reference letters, and work experience evidence. An employment portfolio includes work-related evidence such as work samples, performance evaluations, and training certificates. An assessment portfolio documents learning progress, projects, assignments, achievements, and reflections over time.\n\nI learned that an assessment portfolio is especially important for students because it shows academic growth and development. A good portfolio should have a clear purpose, suitable audience, organised sections, relevant evidence, self-assessment, and professional appearance. Each evidence item should include context explaining why it is included and what was learned or achieved from it.\n\nThe lesson also introduced online platforms that can be used to create digital portfolios, such as LinkedIn, Behance, Google Sites, WordPress, Wix, Weebly, Squarespace, Adobe Portfolio, GitHub Pages, Cargo, Portfoliobox, Journo Portfolio, and Pathbrite. I also learned the importance of regularly updating my portfolio, seeking feedback, tailoring the portfolio for different purposes, keeping backups, and protecting sensitive personal information.",
   reportReflection:
@@ -604,7 +603,7 @@ export const weekSix = {
   status: "Completed",
   preview: "Preparing, communicating, and presenting myself confidently in professional interviews.",
   intro:
-    "This week focused on Interview Skills and helped me understand how to prepare for job interviews confidently. I learned the importance of verbal and non-verbal communication, active listening, clear responses, professional grooming, company research, and structured answering techniques. The session also introduced the STAR method, common interview questions, mock interview practice, and interview do’s and don’ts.",
+    "This week focused on Interview Skills and helped me understand how to prepare for job interviews confidently. I learned the importance of verbal and non-verbal communication, active listening, clear responses, professional grooming, company research, and structured answering techniques. The session also introduced the STAR method, common interview questions, mock interview practice, and interview doâ€™s and donâ€™ts.",
   learningOutcomes: [
     "Understand the purpose and structure of a job interview.",
     "Appraise the role of effective verbal and non-verbal communication in interviews.",
@@ -612,20 +611,20 @@ export const weekSix = {
     "Learn how to research a company and understand the job description before an interview.",
     "Practice answering interview questions using the STAR method.",
     "Understand the importance of active listening, body language, confidence, and grooming.",
-    "Identify common do’s and don’ts in interviews.",
+    "Identify common doâ€™s and donâ€™ts in interviews.",
     "Reflect on strengths and weaknesses through mock interview practice."
   ],
   learned: [
     "A job interview is a professional conversation between an applicant and an organisation representative.",
     "Both the interviewer and interviewee use the interview to gather information and evidence.",
-    "The interviewer wants to understand the applicant’s skills, knowledge, competencies, and experience.",
+    "The interviewer wants to understand the applicantâ€™s skills, knowledge, competencies, and experience.",
     "The interviewee should also learn about the job, organisation, working environment, colleagues, and expectations.",
     "Preparation is important because it helps reduce fear and improve confidence.",
     "A good interview strategy focuses on what I want the interviewer to know, weaknesses to minimise, and what I need to know about the role.",
     "Communication skills are important because attitude, confidence, and personality are judged through responses and behaviour.",
     "Non-verbal communication includes eye contact, posture, smile, tone of voice, facial expression, hand movements, and confidence.",
     "Active listening means paying attention, showing interest, asking for clarification, avoiding judgment, and responding appropriately.",
-    "The 6 C’s of effective communication are clear, concise, correct, complete, concrete, courteous, and confident.",
+    "The 6 Câ€™s of effective communication are clear, concise, correct, complete, concrete, courteous, and confident.",
     "The STAR method helps structure answers using Situation, Task, Action, and Result.",
     "Professional grooming and dressing are important because appearance creates a first impression.",
     "A mock interview helps identify interview strengths, weaknesses, and areas for improvement."
@@ -637,14 +636,14 @@ export const weekSix = {
     ["Non-Verbal Communication", "Eye contact, smile, posture, handshake, tone of voice, gestures, and confidence strongly influence first impressions."],
     ["Active Listening", "Paying attention, showing interest, asking for clarification, and responding appropriately."],
     ["STAR Method", "Situation, Task, Action, and Result provide a clear structure for behavioural interview answers."],
-    ["Interview Do’s and Don’ts", "Successful interview behaviour includes preparation, punctuality, professional grooming, careful listening, and thoughtful questions."],
+    ["Interview Doâ€™s and Donâ€™ts", "Successful interview behaviour includes preparation, punctuality, professional grooming, careful listening, and thoughtful questions."],
     ["Mock Interview", "Mock interviews practise real situations, improve confidence, and evaluate verbal and non-verbal behaviours."]
   ],
   activities: [
     { title: "Interview Skills Lecture", description: "I learned the importance of effective verbal and non-verbal communication in job interviews." },
     { title: "Company Research and Preparation Discussion", description: "I understood that researching the company, job description, mission, values, products, and recent news helps tailor interview answers." },
     { title: "STAR Method Practice", description: "I learned how to structure answers using Situation, Task, Action, and Result to explain past experiences clearly." },
-    { title: "Do’s and Don’ts Activity", description: "I identified correct and incorrect behaviours in interviews, including punctuality, grooming, body language, language use, and follow-up." },
+    { title: "Doâ€™s and Donâ€™ts Activity", description: "I identified correct and incorrect behaviours in interviews, including punctuality, grooming, body language, language use, and follow-up." },
     { title: "Mock Interview Practice", description: "I practised interview questions and understood how interviewees are evaluated based on dressing, handshake, eye contact, posture, listening, confidence, clear answers, enthusiasm, and company knowledge." },
     { title: "Interview Questions Practice", description: "I reviewed common questions including Tell me about yourself, strengths, weaknesses, motivation, and behavioural questions." }
   ],
@@ -657,13 +656,13 @@ export const weekSix = {
   evidence: [
     "Job Interviews lecture slides", "Job Hunting lecture slides", "Interview skills document",
     "Interview questions worksheet", "Answer key", "Mock interview evaluation sheet",
-    "Bad interview video discussion", "Do’s and don’ts activity", "Lecture photos", "Reflection notes"
+    "Bad interview video discussion", "Doâ€™s and donâ€™ts activity", "Lecture photos", "Reflection notes"
   ],
   photos: [
     { src: "/assets/interview-skills/photo1.jpg", caption: "Interview skills lecture session" },
     { src: "/assets/interview-skills/photo2.jpg", caption: "STAR method and communication practice" },
     { src: "/assets/interview-skills/photo3.jpg", caption: "Mock interview preparation" },
-    { src: "/assets/interview-skills/photo4.jpg", caption: "Interview do’s and don’ts activity" }
+    { src: "/assets/interview-skills/photo4.jpg", caption: "Interview doâ€™s and donâ€™ts activity" }
   ],
   negativePoint:
     "At first, I felt nervous about answering interview questions confidently. I also realised that I need to improve how I structure my answers using specific examples instead of giving short or general answers. Another area I need to improve is maintaining confidence and reducing nervousness during formal interviews.",
@@ -672,9 +671,9 @@ export const weekSix = {
   reflection:
     "This session helped me understand that interview success depends on both preparation and communication. Before this lesson, I thought interviews were mainly about answering questions correctly. However, I learned that interviews also assess confidence, attitude, body language, listening skills, company knowledge, and professional behaviour.\n\nThe STAR method helped me understand how to answer behavioural questions using real examples. I also learned that non-verbal communication, such as eye contact, posture, smile, and tone of voice, can strongly affect the impression I create. The mock interview activity helped me identify my strengths and weaknesses and gave me a better idea of how to improve before facing a real interview.\n\nOverall, this week helped me become more confident and prepared for future internship and job interviews. It encouraged me to practise regularly, present myself professionally, and communicate my skills clearly.",
   reportIntro:
-    "During this session, I learned about Interview Skills and how to prepare for job interviews effectively. The lesson focused on verbal communication, non-verbal communication, active listening, grooming, preparation, STAR method, mock interview practice, and interview do’s and don’ts.",
+    "During this session, I learned about Interview Skills and how to prepare for job interviews effectively. The lesson focused on verbal communication, non-verbal communication, active listening, grooming, preparation, STAR method, mock interview practice, and interview doâ€™s and donâ€™ts.",
   reportSummary:
-    "A job interview is a professional conversation between a job applicant and a representative of an organisation. The interviewer uses the interview to understand the applicant’s competencies, skills, knowledge, and experience. At the same time, the applicant can learn about the job, organisation, working environment, and expectations.\n\nThe lesson explained that preparation is very important for interview success. This includes researching the company, understanding the job description, preparing answers, preparing questions, dressing professionally, and practising body language. I learned that effective communication includes listening, responding, questioning, and using clear language.\n\nThe session also highlighted the importance of non-verbal communication. Eye contact, posture, smile, tone of voice, handshake, and facial expressions can create a strong impression during an interview. I also learned the 6 C’s of effective communication and the STAR method for answering behavioural interview questions clearly using real examples.",
+    "A job interview is a professional conversation between a job applicant and a representative of an organisation. The interviewer uses the interview to understand the applicantâ€™s competencies, skills, knowledge, and experience. At the same time, the applicant can learn about the job, organisation, working environment, and expectations.\n\nThe lesson explained that preparation is very important for interview success. This includes researching the company, understanding the job description, preparing answers, preparing questions, dressing professionally, and practising body language. I learned that effective communication includes listening, responding, questioning, and using clear language.\n\nThe session also highlighted the importance of non-verbal communication. Eye contact, posture, smile, tone of voice, handshake, and facial expressions can create a strong impression during an interview. I also learned the 6 Câ€™s of effective communication and the STAR method for answering behavioural interview questions clearly using real examples.",
   reportReflection:
     "This session helped me understand that job interviews require preparation, confidence, communication skills, and professional behaviour. I learned that a successful candidate should research the company, answer questions with specific examples, maintain good eye contact, listen carefully, show enthusiasm, and ask suitable questions. Before this session, I felt nervous about interviews and was unsure how to answer some questions. Overall, this topic helped me become more confident and better prepared for future interviews."
 };
@@ -761,9 +760,9 @@ export const weekNine = {
   negativePoint:
     "At first, I thought negotiation was mainly about convincing the other person to accept my idea. However, this session helped me understand that effective negotiation is about preparation, understanding interests, listening carefully, and finding a solution that can benefit both sides. I also realised that I need to improve my confidence and ability to respond calmly during difficult discussions.",
   improvementPlan:
-    "To improve, I will prepare properly before negotiations, identify my BATNA, understand the other party’s interests, practise active listening, ask better questions, and avoid emotional reactions. I will also focus on creating win-win solutions and reflecting after each negotiation experience to improve my future performance.",
+    "To improve, I will prepare properly before negotiations, identify my BATNA, understand the other partyâ€™s interests, practise active listening, ask better questions, and avoid emotional reactions. I will also focus on creating win-win solutions and reflecting after each negotiation experience to improve my future performance.",
   reflection:
-    "The Art of Negotiation session helped me understand that negotiation is an important professional skill for both workplace and personal situations. Before this topic, I thought negotiation was only about getting what I wanted. However, I learned that successful negotiation requires preparation, communication, empathy, strategy, and respect for the relationship between both parties.\n\nLearning about BATNA was especially useful because it showed me the importance of having a fallback option before entering a negotiation. I also understood that active listening and effective questioning can help identify the other party’s real interests. The role-play activity helped me apply the concepts in a practical way and showed me how challenging it can be to stay calm, confident, and fair during negotiation.\n\nOverall, this topic improved my understanding of how to handle disagreements and discussions professionally. It helped me realise that negotiation is not about conflict, but about finding a balanced and mutually acceptable solution.",
+    "The Art of Negotiation session helped me understand that negotiation is an important professional skill for both workplace and personal situations. Before this topic, I thought negotiation was only about getting what I wanted. However, I learned that successful negotiation requires preparation, communication, empathy, strategy, and respect for the relationship between both parties.\n\nLearning about BATNA was especially useful because it showed me the importance of having a fallback option before entering a negotiation. I also understood that active listening and effective questioning can help identify the other partyâ€™s real interests. The role-play activity helped me apply the concepts in a practical way and showed me how challenging it can be to stay calm, confident, and fair during negotiation.\n\nOverall, this topic improved my understanding of how to handle disagreements and discussions professionally. It helped me realise that negotiation is not about conflict, but about finding a balanced and mutually acceptable solution.",
   reportIntro:
     "During this session, I learned about The Art of Negotiation and how negotiation can be used to reach mutually acceptable agreements. The lesson explained that negotiation is a structured process where two or more parties exchange offers, counteroffers, and commitments to resolve differences.",
   reportSummary:
@@ -858,10 +857,26 @@ export const weekTen = {
     "Digital etiquette notes", "Reflection notes", "Lecture photos"
   ],
   photos: [
-    { src: "/assets/grooming-etiquette/photo1.jpg", caption: "Grooming and Etiquette lecture session" },
-    { src: "/assets/grooming-etiquette/photo2.jpg", caption: "Learning about first impressions and personal branding" },
-    { src: "/assets/grooming-etiquette/photo3.jpg", caption: "Professional grooming and dress code discussion" },
-    { src: "/assets/grooming-etiquette/photo4.jpg", caption: "Social etiquette and respectful behaviour activity" }
+    {
+      src: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1400&q=85",
+      alt: "Professionally dressed colleagues having a respectful workplace discussion",
+      caption: "Professional appearance, confident posture, and respectful workplace communication"
+    },
+    {
+      src: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=85",
+      alt: "Professional team members communicating and listening to each other",
+      caption: "Social etiquette, active listening, teamwork, and inclusive professional behaviour"
+    },
+    {
+      src: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1400&q=85",
+      alt: "Professional wearing neat formal business clothing",
+      caption: "Understanding neat dress, personal presentation, and a confident first impression"
+    },
+    {
+      src: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=85",
+      alt: "Colleagues greeting and interacting professionally in an office",
+      caption: "Greeting etiquette, respectful interaction, and positive professional relationships"
+    }
   ],
   negativePoint:
     "At first, I thought grooming was mainly about dressing nicely and etiquette was mainly about formal manners. However, this session helped me realise that grooming and etiquette are deeper than appearance. They reflect respect, readiness, confidence, communication, and consideration for others. I also understood that I need to pay more attention to small details such as punctuality, neatness, posture, greeting style, and digital communication.",
@@ -944,7 +959,7 @@ export const weekEleven = {
     { title: "Napkin Etiquette Review", description: "I learned how to use a napkin correctly during a meal and what to avoid." },
     { title: "Ordering and Restaurant Manners Discussion", description: "I learned how to order politely, speak clearly to servers, handle dietary needs, and respect the host." },
     { title: "Posture and Body Language Practice", description: "I learned the importance of sitting properly, keeping phones away, chewing politely, and avoiding reaching across the table." },
-    { title: "Formal and Informal Dining Comparison", description: "I understood the difference between casual restaurant manners, dining at someone’s home, fast food manners, and formal dining rules." },
+    { title: "Formal and Informal Dining Comparison", description: "I understood the difference between casual restaurant manners, dining at someoneâ€™s home, fast food manners, and formal dining rules." },
     { title: "Group Activity - Dinner Party Challenge", description: "I participated in or reflected on a role-play simulation involving arrival, seating, ordering, eating conversation, farewell, and identifying etiquette mistakes." }
   ],
   skills: [
@@ -959,15 +974,43 @@ export const weekEleven = {
     "Phone-free dining notes", "Dinner Party Challenge activity notes",
     "Reflection notes", "Auto-added online images"
   ],
+  dos: [
+    "Place the napkin on your lap soon after sitting down.",
+    "Use utensils from the outside inward for each course.",
+    "Wait until the host begins or everyone has been served.",
+    "Take small bites, chew quietly, and finish before speaking.",
+    "Sit upright and pace yourself with the other diners.",
+    "Say please and thank you, and treat hosts and servers respectfully.",
+    "Pass dishes politely and ask before reaching across the table.",
+    "Keep conversation positive, inclusive, and suitable for the occasion.",
+    "Keep your phone away and give people your full attention.",
+    "Handle spills or dropped utensils calmly and discreetly."
+  ],
+  donts: [
+    "Do not speak while food is in your mouth.",
+    "Do not scroll, text, or take calls during the meal.",
+    "Do not reach across another person or grab shared dishes.",
+    "Do not slurp, chew loudly, or eat much faster than everyone else.",
+    "Do not wave utensils or point with them.",
+    "Do not tuck the napkin into your collar or wipe your face harshly.",
+    "Do not complain loudly or speak disrespectfully to servers.",
+    "Do not discuss gossip, salaries, or uncomfortable topics.",
+    "Do not begin eating before the host or before others are served.",
+    "Do not force your cultural dining habits on other people."
+  ],
   photos: [
-    { title: "Formal Dining Table Setting", src: "https://source.unsplash.com/900x600/?formal-dining,table-setting", alt: "Formal dining table setting with plates, cutlery and glasses", caption: "Learning how to read a formal table setting using the BMW rule." },
-    { title: "Napkin Etiquette", src: "https://source.unsplash.com/900x600/?napkin,table-setting", alt: "Napkin placed neatly on a dining table", caption: "Understanding how to place and use a napkin politely." },
-    { title: "Cutlery and Utensils", src: "https://source.unsplash.com/900x600/?cutlery,plate,table", alt: "Cutlery arranged beside a plate", caption: "Learning how utensils are used from the outside inward." },
-    { title: "Restaurant Dining Manners", src: "https://source.unsplash.com/900x600/?restaurant,dining-table", alt: "Restaurant dining table arrangement", caption: "Practising respectful behaviour in casual and formal restaurants." },
-    { title: "Fine Dining", src: "https://source.unsplash.com/900x600/?fine-dining,dinner", alt: "Fine dining meal setting", caption: "Understanding formal dining manners and multi-course meal behaviour." },
-    { title: "Dining Conversation", src: "https://source.unsplash.com/900x600/?dining,conversation", alt: "People having a polite dining conversation", caption: "Learning polite table conversation and active listening." },
-    { title: "Family or Home Dining", src: "https://source.unsplash.com/900x600/?family-dinner,table", alt: "People dining together at a home table", caption: "Understanding etiquette when dining at someone’s home." },
-    { title: "Phone-Free Dining", src: "https://source.unsplash.com/900x600/?friends,dinner,no-phone", alt: "People enjoying dinner without phones", caption: "Practising digital dining etiquette by keeping phones away." }
+    { title: "Formal Dining Table Setting", src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=85", alt: "Elegant formal restaurant table with plates and glasses", caption: "Reading a formal table setting and preparing for a professional meal." },
+    { title: "Table Setting Details", src: "https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1400&q=85", alt: "Dining table prepared with plates and tableware", caption: "Recognising the correct placement of plates, glasses, and tableware." },
+    { title: "Restaurant Dining Manners", src: "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=85", alt: "Well-prepared restaurant dining area", caption: "Practising respectful behaviour in professional dining spaces." },
+    { title: "Fine Dining Experience", src: "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1400&q=85", alt: "Fine dining restaurant with formally arranged tables", caption: "Understanding formal dining expectations and confident behaviour." },
+    { title: "Dining Conversation", src: "https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1400&q=85", alt: "People enjoying a positive conversation during a meal", caption: "Using polite conversation, active listening, and inclusive table talk." },
+    { title: "Shared Meal Etiquette", src: "https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=1400&q=85", alt: "People sharing food together at a dining table", caption: "Sharing dishes politely and respecting fellow diners." },
+    { title: "Professional Meal", src: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1400&q=85", alt: "Professional colleagues communicating around a table", caption: "Building confidence for networking meals and professional gatherings." },
+    { title: "Dining Pace and Presentation", src: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1400&q=85", alt: "Neatly presented dishes arranged for a shared meal", caption: "Eating at a considerate pace and appreciating meal presentation." },
+    { title: "Restaurant Service Etiquette", src: "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1400&q=85", alt: "Restaurant tables ready for guests", caption: "Respecting restaurant staff, hosts, and shared dining environments." },
+    { title: "Casual Dining Manners", src: "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1400&q=85", alt: "Friends sharing a casual meal at a table", caption: "Applying good manners during informal and everyday meals." },
+    { title: "Formal Dinner Atmosphere", src: "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1400&q=85", alt: "Elegant formal dinner venue with prepared tables", caption: "Preparing for formal dinners, events, and professional occasions." },
+    { title: "Food Presentation and Respect", src: "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=1400&q=85", alt: "Carefully presented food on a dining table", caption: "Showing respect for the meal and the effort behind its preparation." }
   ],
   localPhotoPlaceholders: [
     "/assets/dining-etiquette/photo1.jpg", "/assets/dining-etiquette/photo2.jpg",

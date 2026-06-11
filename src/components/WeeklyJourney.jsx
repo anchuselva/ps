@@ -30,13 +30,14 @@ export default function WeeklyJourney({ weeks, project, onOpen, onNavigate }) {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
         const cards = [...track.querySelectorAll(".journey-card-slot")];
-        const centre = track.scrollLeft + track.clientWidth / 2;
+        const firstCardWidth = cards[0]?.offsetWidth || 0;
+        const focusPoint = track.scrollLeft + firstCardWidth / 2;
         let closest = 0;
         let distance = Number.POSITIVE_INFINITY;
 
         cards.forEach((card, index) => {
           const cardCentre = card.offsetLeft + card.offsetWidth / 2;
-          const nextDistance = Math.abs(cardCentre - centre);
+          const nextDistance = Math.abs(cardCentre - focusPoint);
           if (nextDistance < distance) {
             closest = index;
             distance = nextDistance;
@@ -62,7 +63,7 @@ export default function WeeklyJourney({ weeks, project, onOpen, onNavigate }) {
     const card = cards[index];
     if (!track || !card) return;
     track.scrollTo({
-      left: card.offsetLeft - (track.clientWidth - card.offsetWidth) / 2,
+      left: card.offsetLeft,
       behavior: "smooth"
     });
   };
@@ -102,7 +103,8 @@ export default function WeeklyJourney({ weeks, project, onOpen, onNavigate }) {
           {journeyItems.map((week, index) => (
             <motion.div
               key={week.id}
-              className={`journey-card-slot ${index === activeIndex ? "is-active" : ""}`}
+              className={`journey-card-slot ${index === activeIndex ? "is-active" : ""} ${Math.abs(index - activeIndex) === 1 ? "is-neighbour" : ""}`}
+              aria-current={index === activeIndex ? "step" : undefined}
               variants={{
                 hidden: { opacity: 0, y: 46, scale: .94, filter: "blur(8px)" },
                 visible: { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", transition: { duration: .72, ease: [0.22, 1, 0.36, 1] } }

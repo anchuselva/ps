@@ -6,7 +6,6 @@ import AboutMe from "./components/AboutMe.jsx";
 import ModuleOverview from "./components/ModuleOverview.jsx";
 import WeeklyJourney from "./components/WeeklyJourney.jsx";
 import WeekDetail from "./components/WeekDetail.jsx";
-import EvidenceGallery from "./components/EvidenceGallery.jsx";
 import SkillsGained from "./components/SkillsGained.jsx";
 import PrintableReport from "./components/PrintableReport.jsx";
 import Footer from "./components/Footer.jsx";
@@ -61,8 +60,6 @@ export default function App() {
         return <WeeklyJourney weeks={weeks} project={growGreenProject} onOpen={setActiveWeek} onNavigate={navigate} />;
       case "grow-green":
         return <GroupProjectSection project={growGreenProject} onBack={() => navigate("journey")} />;
-      case "evidence":
-        return <EvidenceGallery evidence={[...weeks[0].evidence, ...weeks[1].evidence]} />;
       case "skills":
         return <SkillsGained skills={coreSkills} />;
       case "report":

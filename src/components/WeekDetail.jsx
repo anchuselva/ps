@@ -108,6 +108,14 @@ export default function WeekDetail({ week, onClose, embedded = false }) {
             ))}
           </div>
         </JournalBlock>
+        {week.dos?.length || week.donts?.length ? (
+          <JournalBlock title="Dining Do's and Don'ts">
+            <div className="dining-guidance-grid compact">
+              <article className="dining-dos"><h3>Do</h3>{week.dos?.map((item) => <p key={item}>{item}</p>)}</article>
+              <article className="dining-donts"><h3>Don't</h3>{week.donts?.map((item) => <p key={item}>{item}</p>)}</article>
+            </div>
+          </JournalBlock>
+        ) : null}
         {week.concepts ? (
           <JournalBlock title="Key Concepts Covered">
             <div className="concept-grid">

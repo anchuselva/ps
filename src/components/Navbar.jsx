@@ -6,7 +6,6 @@ const links = [
   ["home", "Home"],
   ["journey", "Weekly Journey"],
   ["grow-green", "Grow Green"],
-  ["evidence", "Evidence"],
   ["report", "Report"],
   ["contact", "Contact"]
 ];

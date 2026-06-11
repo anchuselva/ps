@@ -329,6 +329,19 @@ function ReportTopicPage({ week, accent }) {
         <div className="report-skill-badges">
           {skills.map((skill) => <span key={skill}>{skill}</span>)}
         </div>
+        {week.dos?.length || week.donts?.length ? (
+          <>
+            <h3 className="report-subheading">Dining Do's and Don'ts</h3>
+            <ReportTable headers={["Do", "Don't"]}>
+              {Array.from({ length: Math.max(week.dos?.length || 0, week.donts?.length || 0) }, (_, index) => (
+                <tr key={`${week.id}-dining-guidance-${index}`}>
+                  <td>{week.dos?.[index] || ""}</td>
+                  <td>{week.donts?.[index] || ""}</td>
+                </tr>
+              ))}
+            </ReportTable>
+          </>
+        ) : null}
       </section>
 
       <section className={`report-page report-accent-${accent}`}>
