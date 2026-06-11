@@ -4,6 +4,7 @@ import { X } from "lucide-react";
 import BoardColumn from "./BoardColumn.jsx";
 import BoardCardModal from "./BoardCardModal.jsx";
 import { boardCategories, learningBoardWithGrowGreen as learningBoardData } from "../data/learningBoardData.js";
+import { assetUrl } from "../utils/assetUrl.js";
 
 const STORAGE_KEY = "professional-skills-learning-board";
 
@@ -28,6 +29,7 @@ const emptyCard = (columnId) => ({
 function normalizeCard(card) {
   return {
     ...card,
+    image: assetUrl(card.image),
     whatILearned: Array.isArray(card.whatILearned) ? card.whatILearned : String(card.whatILearned || "").split("\n").filter(Boolean),
     skills: Array.isArray(card.skills) ? card.skills : String(card.skills || "").split(",").map((skill) => skill.trim()).filter(Boolean)
   };
@@ -39,7 +41,10 @@ export default function LearningBoard() {
     const saved = window.localStorage.getItem(STORAGE_KEY);
     if (!saved) return learningBoardData;
     try {
-      return JSON.parse(saved);
+      return JSON.parse(saved).map((column) => ({
+        ...column,
+        cards: column.cards.map(normalizeCard)
+      }));
     } catch {
       return learningBoardData;
     }

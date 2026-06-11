@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowDownRight, BookOpen, Printer, Sparkles } from "lucide-react";
 import { MagneticButton } from "./PremiumMotion.jsx";
+import { assetUrl } from "../utils/assetUrl.js";
 
 const infoCards = [
   ["Field", "Software Engineering"],
@@ -106,7 +107,7 @@ export default function AboutMeSection({ onNavigate }) {
               <div className="home-about-photo">
                 {!photoFailed ? (
                   <img
-                    src="/assets/profile/anchuga.jpg"
+                    src={assetUrl("/assets/profile/anchuga.jpg")}
                     alt="Portrait of Anchuga Selvaratnam"
                     onError={() => setPhotoFailed(true)}
                   />

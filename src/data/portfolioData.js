@@ -1,4 +1,6 @@
-﻿// Edit your personal details here before submitting or printing the report.
+import { assetUrl } from "../utils/assetUrl.js";
+
+// Edit your personal details here before submitting or printing the report.
 export const studentProfile = {
   name: "Anchuga Selvaratnam",
   studentId: "SA24610389",
@@ -81,19 +83,19 @@ export const weekOne = {
   ],
   photos: [
     {
-      src: "/assets/week1/photo1.jpg",
+      src: assetUrl("/assets/week1/photo1.jpg"),
       caption: "Lecture introduction session"
     },
     {
-      src: "/assets/week1/photo2.jpg",
+      src: assetUrl("/assets/week1/photo2.jpg"),
       caption: "Skills match-up activity"
     },
     {
-      src: "/assets/week1/photo3.jpg",
+      src: assetUrl("/assets/week1/photo3.jpg"),
       caption: "Johari Window worksheet activity"
     },
     {
-      src: "/assets/week1/photo4.jpg",
+      src: assetUrl("/assets/week1/photo4.jpg"),
       caption: "Group discussion and role-play moment"
     }
   ],
@@ -274,10 +276,10 @@ export const weekTwo = {
     }
   ],
   photos: [
-    { src: "/assets/week2/photo1.jpg", caption: "Emotional Intelligence lecture session" },
-    { src: "/assets/week2/photo2.jpg", caption: "Class discussion on emotions and behaviour" },
-    { src: "/assets/week2/photo3.jpg", caption: "Self-awareness and reflection moment" },
-    { src: "/assets/week2/photo4.jpg", caption: "Learning empathy, motivation, and social skills" }
+    { src: assetUrl("/assets/week2/photo1.jpg"), caption: "Emotional Intelligence lecture session" },
+    { src: assetUrl("/assets/week2/photo2.jpg"), caption: "Class discussion on emotions and behaviour" },
+    { src: assetUrl("/assets/week2/photo3.jpg"), caption: "Self-awareness and reflection moment" },
+    { src: assetUrl("/assets/week2/photo4.jpg"), caption: "Learning empathy, motivation, and social skills" }
   ],
   evidence: [
     "ðŸ“˜ Emotional Intelligence PowerPoint",
@@ -381,14 +383,14 @@ export const weekThree = {
     "Cover letter exercise", "Peer feedback notes", "Lecture photos"
   ],
   documents: [
-    { title: "My Updated CV", path: "/assets/week3/my-cv.pdf" },
-    { title: "My Cover Letter", path: "/assets/week3/my-cover-letter.pdf" }
+    { title: "My Updated CV", path: assetUrl("/assets/week3/my-cv.pdf") },
+    { title: "My Cover Letter", path: assetUrl("/assets/week3/my-cover-letter.pdf") }
   ],
   photos: [
-    { src: "/assets/week3/photo1.jpg", caption: "CV writing lecture session" },
-    { src: "/assets/week3/photo2.jpg", caption: "Learning CV structure and formatting" },
-    { src: "/assets/week3/photo3.jpg", caption: "Cover letter writing activity" },
-    { src: "/assets/week3/photo4.jpg", caption: "Reviewing CV and career goals" }
+    { src: assetUrl("/assets/week3/photo1.jpg"), caption: "CV writing lecture session" },
+    { src: assetUrl("/assets/week3/photo2.jpg"), caption: "Learning CV structure and formatting" },
+    { src: assetUrl("/assets/week3/photo3.jpg"), caption: "Cover letter writing activity" },
+    { src: assetUrl("/assets/week3/photo4.jpg"), caption: "Reviewing CV and career goals" }
   ],
   negativePoint:
     "At the beginning of this lesson, I found it challenging to decide what information should be included in a CV and what should be avoided. I also realized that tailoring a CV for a specific job requires careful reading of the job description and proper selection of relevant skills.",
@@ -474,10 +476,10 @@ export const weekFour = {
     "Printable portfolio report evidence", "Lecture photos"
   ],
   photos: [
-    { src: "/assets/portfolio-management/photo1.jpg", caption: "Portfolio management lecture session" },
-    { src: "/assets/portfolio-management/photo2.jpg", caption: "Learning about portfolio uses and types" },
-    { src: "/assets/portfolio-management/photo3.jpg", caption: "Planning assessment portfolio structure" },
-    { src: "/assets/portfolio-management/photo4.jpg", caption: "Digital portfolio and reflection notes" }
+    { src: assetUrl("/assets/portfolio-management/photo1.jpg"), caption: "Portfolio management lecture session" },
+    { src: assetUrl("/assets/portfolio-management/photo2.jpg"), caption: "Learning about portfolio uses and types" },
+    { src: assetUrl("/assets/portfolio-management/photo3.jpg"), caption: "Planning assessment portfolio structure" },
+    { src: assetUrl("/assets/portfolio-management/photo4.jpg"), caption: "Digital portfolio and reflection notes" }
   ],
   negativePoint:
     "At first, I thought a portfolio was only a collection of documents, certificates, and evidence. However, this session helped me realise that a good portfolio must have a clear purpose, organised structure, relevant evidence, meaningful reflection, and professional presentation. I also understood that I need to improve how I explain the significance of each evidence item.",
@@ -574,10 +576,10 @@ export const weekFive = {
     "ACM code notes", "Lecture photos", "Personal reflection notes"
   ],
   photos: [
-    { src: "/assets/code-of-ethics/photo1.jpg", caption: "Professional responsibilities lecture session" },
-    { src: "/assets/code-of-ethics/photo2.jpg", caption: "Learning about ethics and professional conduct" },
-    { src: "/assets/code-of-ethics/photo3.jpg", caption: "Code of ethics discussion" },
-    { src: "/assets/code-of-ethics/photo4.jpg", caption: "Ethical decision-making reflection" }
+    { src: assetUrl("/assets/code-of-ethics/photo1.jpg"), caption: "Professional responsibilities lecture session" },
+    { src: assetUrl("/assets/code-of-ethics/photo2.jpg"), caption: "Learning about ethics and professional conduct" },
+    { src: assetUrl("/assets/code-of-ethics/photo3.jpg"), caption: "Code of ethics discussion" },
+    { src: assetUrl("/assets/code-of-ethics/photo4.jpg"), caption: "Ethical decision-making reflection" }
   ],
   negativePoint:
     "At first, I thought ethics was mainly about general good behaviour. However, I realised that in computing, ethical decisions can have serious effects on users, organisations, data privacy, public safety, and society. I also understood that I need to improve my ability to analyse ethical dilemmas from different stakeholder perspectives instead of only looking at the technical side.",
@@ -659,10 +661,10 @@ export const weekSix = {
     "Bad interview video discussion", "Doâ€™s and donâ€™ts activity", "Lecture photos", "Reflection notes"
   ],
   photos: [
-    { src: "/assets/interview-skills/photo1.jpg", caption: "Interview skills lecture session" },
-    { src: "/assets/interview-skills/photo2.jpg", caption: "STAR method and communication practice" },
-    { src: "/assets/interview-skills/photo3.jpg", caption: "Mock interview preparation" },
-    { src: "/assets/interview-skills/photo4.jpg", caption: "Interview doâ€™s and donâ€™ts activity" }
+    { src: assetUrl("/assets/interview-skills/photo1.jpg"), caption: "Interview skills lecture session" },
+    { src: assetUrl("/assets/interview-skills/photo2.jpg"), caption: "STAR method and communication practice" },
+    { src: assetUrl("/assets/interview-skills/photo3.jpg"), caption: "Mock interview preparation" },
+    { src: assetUrl("/assets/interview-skills/photo4.jpg"), caption: "Interview doâ€™s and donâ€™ts activity" }
   ],
   negativePoint:
     "At first, I felt nervous about answering interview questions confidently. I also realised that I need to improve how I structure my answers using specific examples instead of giving short or general answers. Another area I need to improve is maintaining confidence and reducing nervousness during formal interviews.",
@@ -752,10 +754,10 @@ export const weekNine = {
     "Group role-play activity notes", "Reflection notes", "Lecture photos"
   ],
   photos: [
-    { src: "/assets/negotiation/photo1.jpg", caption: "The Art of Negotiation lecture session" },
-    { src: "/assets/negotiation/photo2.jpg", caption: "Learning about BATNA and negotiation preparation" },
-    { src: "/assets/negotiation/photo3.jpg", caption: "Negotiation role-play group activity" },
-    { src: "/assets/negotiation/photo4.jpg", caption: "Reflection on win-win negotiation outcomes" }
+    { src: assetUrl("/assets/negotiation/photo1.jpg"), caption: "The Art of Negotiation lecture session" },
+    { src: assetUrl("/assets/negotiation/photo2.jpg"), caption: "Learning about BATNA and negotiation preparation" },
+    { src: assetUrl("/assets/negotiation/photo3.jpg"), caption: "Negotiation role-play group activity" },
+    { src: assetUrl("/assets/negotiation/photo4.jpg"), caption: "Reflection on win-win negotiation outcomes" }
   ],
   negativePoint:
     "At first, I thought negotiation was mainly about convincing the other person to accept my idea. However, this session helped me understand that effective negotiation is about preparation, understanding interests, listening carefully, and finding a solution that can benefit both sides. I also realised that I need to improve my confidence and ability to respond calmly during difficult discussions.",
@@ -1013,8 +1015,8 @@ export const weekEleven = {
     { title: "Food Presentation and Respect", src: "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=1400&q=85", alt: "Carefully presented food on a dining table", caption: "Showing respect for the meal and the effort behind its preparation." }
   ],
   localPhotoPlaceholders: [
-    "/assets/dining-etiquette/photo1.jpg", "/assets/dining-etiquette/photo2.jpg",
-    "/assets/dining-etiquette/photo3.jpg", "/assets/dining-etiquette/photo4.jpg"
+    assetUrl("/assets/dining-etiquette/photo1.jpg"), assetUrl("/assets/dining-etiquette/photo2.jpg"),
+    assetUrl("/assets/dining-etiquette/photo3.jpg"), assetUrl("/assets/dining-etiquette/photo4.jpg")
   ],
   negativePoint:
     "At first, I thought dining etiquette was only about formal dinners and expensive restaurants. However, this session helped me realise that table manners are useful in daily life, interviews, networking meals, family gatherings, and professional events. I also understood that I need to improve my confidence in formal table settings, especially using utensils correctly and knowing how to behave during multi-course meals.",
@@ -1134,10 +1136,10 @@ export const weekSeven = {
     "Lecture photos"
   ],
   photos: [
-    { src: "/assets/meetings-minutes/photo1.jpg", fallbackSrc: "https://source.unsplash.com/900x600/?business-meeting,team", caption: "Meetings and Minutes Writing lecture session" },
-    { src: "/assets/meetings-minutes/photo2.jpg", fallbackSrc: "https://source.unsplash.com/900x600/?meeting-notes,agenda", caption: "Learning about meeting types and planning" },
-    { src: "/assets/meetings-minutes/photo3.jpg", fallbackSrc: "https://source.unsplash.com/900x600/?conference-room,meeting", caption: "Minutes writing and meeting document discussion" },
-    { src: "/assets/meetings-minutes/photo4.jpg", fallbackSrc: "https://source.unsplash.com/900x600/?online-meeting,laptop", caption: "Rehabilitation centre meeting role-play activity" }
+    { src: assetUrl("/assets/meetings-minutes/photo1.jpg"), fallbackSrc: "https://source.unsplash.com/900x600/?business-meeting,team", caption: "Meetings and Minutes Writing lecture session" },
+    { src: assetUrl("/assets/meetings-minutes/photo2.jpg"), fallbackSrc: "https://source.unsplash.com/900x600/?meeting-notes,agenda", caption: "Learning about meeting types and planning" },
+    { src: assetUrl("/assets/meetings-minutes/photo3.jpg"), fallbackSrc: "https://source.unsplash.com/900x600/?conference-room,meeting", caption: "Minutes writing and meeting document discussion" },
+    { src: assetUrl("/assets/meetings-minutes/photo4.jpg"), fallbackSrc: "https://source.unsplash.com/900x600/?online-meeting,laptop", caption: "Rehabilitation centre meeting role-play activity" }
   ],
   negativePoint:
     "At first, I thought meetings were only about discussing ideas verbally. However, this topic helped me understand that effective meetings require planning, structure, proper documents, clear roles, productive language, and accurate minutes. I also realised that I need to improve my confidence in speaking during meetings and my ability to write concise and neutral minutes.",
@@ -1229,10 +1231,10 @@ export const weekEight = {
     "Lecture photos"
   ],
   photos: [
-    { src: "/assets/telephone-etiquette/photo1.jpg", fallbackSrc: "https://source.unsplash.com/900x600/?business-phone,office", caption: "Telephone etiquette lecture session" },
-    { src: "/assets/telephone-etiquette/photo2.jpg", fallbackSrc: "https://source.unsplash.com/900x600/?customer-service,call-center", caption: "Learning professional call handling" },
-    { src: "/assets/telephone-etiquette/photo3.jpg", fallbackSrc: "https://source.unsplash.com/900x600/?telephone,office-desk", caption: "Telephone message-taking practice" },
-    { src: "/assets/telephone-etiquette/photo4.jpg", fallbackSrc: "https://source.unsplash.com/900x600/?email,communication", caption: "Online and email etiquette discussion" }
+    { src: assetUrl("/assets/telephone-etiquette/photo1.jpg"), fallbackSrc: "https://source.unsplash.com/900x600/?business-phone,office", caption: "Telephone etiquette lecture session" },
+    { src: assetUrl("/assets/telephone-etiquette/photo2.jpg"), fallbackSrc: "https://source.unsplash.com/900x600/?customer-service,call-center", caption: "Learning professional call handling" },
+    { src: assetUrl("/assets/telephone-etiquette/photo3.jpg"), fallbackSrc: "https://source.unsplash.com/900x600/?telephone,office-desk", caption: "Telephone message-taking practice" },
+    { src: assetUrl("/assets/telephone-etiquette/photo4.jpg"), fallbackSrc: "https://source.unsplash.com/900x600/?email,communication", caption: "Online and email etiquette discussion" }
   ],
   negativePoint:
     "At first, I thought telephone etiquette was mainly about answering calls politely. However, this session helped me realise that professional call handling includes many details such as tone, clarity, listening, hold procedure, transferring calls, taking accurate messages, and closing the conversation properly. I also understood that I need to improve my confidence and fluency when speaking professionally on calls.",

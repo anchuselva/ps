@@ -1,4 +1,6 @@
 // Edit Grow Green project details, plant names, and photo paths here.
+import { assetUrl } from "../utils/assetUrl.js";
+
 export const growGreenProject = {
   id: "grow-green",
   weekNumber: "SP",
@@ -37,11 +39,11 @@ export const growGreenProject = {
     { name: "Small Decorative Indoor Plants", icon: "🌱", badge: "Compact Display", care: "Varied", description: "Small decorative indoor plants that add greenery to desks, study spaces, and offices." }
   ],
   galleryPhotos: [
-    { src: "/assets/growgreen/p7.jpeg", caption: "Grow Green combined project team" },
-    { src: "/assets/growgreen/ps1.jpeg", caption: "Grow Green photo booth team moment" },
-    { src: "/assets/growgreen/ps2.jpeg", caption: "Students celebrating plant adoption" },
-    { src: "/assets/growgreen/ps3.jpeg", caption: "Plant collection prepared for adoption" },
-    { src: "/assets/growgreen/ps4.jpeg", caption: "Lecturer selecting a plant at the event" }
+    { src: assetUrl("/assets/growgreen/p7.jpeg"), caption: "Grow Green combined project team" },
+    { src: assetUrl("/assets/growgreen/ps1.jpeg"), caption: "Grow Green photo booth team moment" },
+    { src: assetUrl("/assets/growgreen/ps2.jpeg"), caption: "Students celebrating plant adoption" },
+    { src: assetUrl("/assets/growgreen/ps3.jpeg"), caption: "Plant collection prepared for adoption" },
+    { src: assetUrl("/assets/growgreen/ps4.jpeg"), caption: "Lecturer selecting a plant at the event" }
   ],
   contribution:
     "Through this group project, I experienced teamwork, communication, coordination, planning, and public interaction. Since four groups worked together, the project required collaboration, responsibility sharing, and coordination to ensure the event was successful. I also learned how to engage participants, explain the purpose of the project, and contribute to an organized event setup.",

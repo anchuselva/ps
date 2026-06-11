@@ -10,6 +10,7 @@ import {
   Printer,
   Sparkles
 } from "lucide-react";
+import { assetUrl } from "../utils/assetUrl.js";
 
 const REPORT_SKILLS = [
   ["Communication", "Introduction to Professional Skills", 92],
@@ -159,7 +160,7 @@ function ReportStudentProfile({ profile }) {
       <ReportHeading icon={<GraduationCap size={20} />} eyebrow="Portfolio Author" title="Student Profile" />
       <div className="report-profile-layout">
         <div className="report-profile-photo">
-          <img src="/assets/profile/anchuga.jpg" alt="Anchuga Selvaratnam" />
+          <img src={assetUrl("/assets/profile/anchuga.jpg")} alt="Anchuga Selvaratnam" />
         </div>
         <dl className="report-profile-details">
           <div><dt>Name</dt><dd>{profile.name || "Anchuga Selvaratnam"}</dd></div>
